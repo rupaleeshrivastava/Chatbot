@@ -1,0 +1,12 @@
+from setuptools import find_packages, setup
+
+setup(
+  name="chatbot",
+  version="0.1.0",
+  author="Rupalee Shrivastava",
+  author_email="rupaleeshrivastava@gmail.com",
+  packages=find_packages(),
+  install_requires=[],
+  )
+
+

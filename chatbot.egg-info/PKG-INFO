@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: chatbot
+Version: 0.1.0
+Author: Rupalee Shrivastava
+Author-email: rupaleeshrivastava@gmail.com
+License-File: LICENCE
+Dynamic: author
+Dynamic: author-email
+Dynamic: license-file
